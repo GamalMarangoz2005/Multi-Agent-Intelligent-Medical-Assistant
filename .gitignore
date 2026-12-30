@@ -32,4 +32,6 @@ data/processed/
 
 # OS & editor clutter
 .DS_Store
-Thumbs.db
+Thumbs.db# Generated UI/vision artifacts
+reports/gradcam/
+reports/uploads/
