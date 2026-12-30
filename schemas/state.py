@@ -64,6 +64,7 @@ class AssistantState(TypedDict):
     conflict_reasons: list[str]
     retry_count: int
     max_retries: int
+    retry_executed: bool
     evidence_sufficient: bool
     abstain: bool
     abstain_reason: str | None
@@ -103,6 +104,7 @@ def initial_state(
         "conflict_reasons": [],
         "retry_count": 0,
         "max_retries": max_retries,
+        "retry_executed": False,
         "evidence_sufficient": False,
         "abstain": False,
         "abstain_reason": None,

@@ -28,17 +28,13 @@ def _route_after_verification(
     if state.get("abstain"):
         return "report"
     if state.get("has_conflict") and state.get("retry_count", 0) <= state.get("max_retries", 1):
-        # First verification pass incremented retry_count to 1 on conflict;
-        # avoid re-running the retry branch more than max_retries times.
-        if state.get("_retry_executed"):
+        if state.get("retry_executed"):
             return "report"
         return "retry_image"
     return "report"
 
-
 def _mark_retry_executed_node(state: AssistantState) -> dict[str, Any]:
-    return {"_retry_executed": True}  # type: ignore[typeddict-item]
-
+    return {"retry_executed": True}
 
 def _finalize_latency_node(state: AssistantState) -> dict[str, Any]:
     latency = dict(state.get("latency_ms", {}))
