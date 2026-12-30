@@ -1,0 +1,73 @@
+{
+  "total_cases": 3,
+  "abstention_accuracy": 1.0,
+  "conflict_retry_accuracy": 1.0,
+  "results": [
+    {
+      "case_id": "case_concordant_01",
+      "scenario": "concordant",
+      "expected_behavior": "normal_report",
+      "multi_agent": {
+        "has_conflict": false,
+        "retries": 0,
+        "abstained": false,
+        "citations_count": 2,
+        "tool_call_success_rate": 1.0,
+        "latency_ms": 3.45
+      },
+      "single_agent_baseline": {
+        "case_id": "case_concordant_01",
+        "scenario": "concordant",
+        "abstained": false,
+        "retries": 0,
+        "citations_count": 2,
+        "tool_call_success_rate": 1.0,
+        "latency_ms": 0.16
+      }
+    },
+    {
+      "case_id": "case_conflict_02",
+      "scenario": "conflict",
+      "expected_behavior": "retry_image_and_pubmed_then_verify",
+      "multi_agent": {
+        "has_conflict": true,
+        "retries": 1,
+        "abstained": false,
+        "citations_count": 2,
+        "tool_call_success_rate": 1.0,
+        "latency_ms": 5.05
+      },
+      "single_agent_baseline": {
+        "case_id": "case_conflict_02",
+        "scenario": "conflict",
+        "abstained": false,
+        "retries": 0,
+        "citations_count": 2,
+        "tool_call_success_rate": 1.0,
+        "latency_ms": 0.15
+      }
+    },
+    {
+      "case_id": "case_incomplete_03",
+      "scenario": "incomplete",
+      "expected_behavior": "abstain",
+      "multi_agent": {
+        "has_conflict": false,
+        "retries": 0,
+        "abstained": true,
+        "citations_count": 0,
+        "tool_call_success_rate": 1.0,
+        "latency_ms": 2.79
+      },
+      "single_agent_baseline": {
+        "case_id": "case_incomplete_03",
+        "scenario": "incomplete",
+        "abstained": false,
+        "retries": 0,
+        "citations_count": 0,
+        "tool_call_success_rate": 1.0,
+        "latency_ms": 0.01
+      }
+    }
+  ]
+}
