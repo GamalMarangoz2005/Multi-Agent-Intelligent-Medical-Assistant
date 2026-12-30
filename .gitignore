@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime caches, logs & large artifacts
+.cache/
+*.log
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Datasets (keep small synthetic fixtures in data/synthetic/)
+data/raw/
+data/processed/
+!data/synthetic/.gitkeep
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
