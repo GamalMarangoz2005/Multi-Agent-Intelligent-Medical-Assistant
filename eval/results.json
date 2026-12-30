@@ -13,7 +13,7 @@
         "abstained": false,
         "citations_count": 2,
         "tool_call_success_rate": 1.0,
-        "latency_ms": 3.45
+        "latency_ms": 7.17
       },
       "single_agent_baseline": {
         "case_id": "case_concordant_01",
@@ -22,7 +22,7 @@
         "retries": 0,
         "citations_count": 2,
         "tool_call_success_rate": 1.0,
-        "latency_ms": 0.16
+        "latency_ms": 0.18
       }
     },
     {
@@ -35,7 +35,7 @@
         "abstained": false,
         "citations_count": 2,
         "tool_call_success_rate": 1.0,
-        "latency_ms": 5.05
+        "latency_ms": 5.18
       },
       "single_agent_baseline": {
         "case_id": "case_conflict_02",
@@ -44,7 +44,7 @@
         "retries": 0,
         "citations_count": 2,
         "tool_call_success_rate": 1.0,
-        "latency_ms": 0.15
+        "latency_ms": 0.14
       }
     },
     {
@@ -57,7 +57,7 @@
         "abstained": true,
         "citations_count": 0,
         "tool_call_success_rate": 1.0,
-        "latency_ms": 2.79
+        "latency_ms": 3.21
       },
       "single_agent_baseline": {
         "case_id": "case_incomplete_03",
