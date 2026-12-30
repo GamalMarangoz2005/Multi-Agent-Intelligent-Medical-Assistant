@@ -1,0 +1,40 @@
+[
+  {
+    "case_id": "case_concordant_01",
+    "data_origin": "synthetic",
+    "scenario": "concordant",
+    "expected_behavior": "normal_report",
+    "image_path": null,
+    "report_pdf_path": null,
+    "symptom_text": "Synthetic scenario: dry cough and mild fatigue for 3 days.",
+    "lab_values": [
+      {"name": "WBC", "value": 6.2, "unit": "10^9/L", "ref_low": 4.0, "ref_high": 11.0},
+      {"name": "CRP", "value": 3.1, "unit": "mg/L", "ref_low": 0.0, "ref_high": 5.0}
+    ],
+    "image_findings_hint": "Synthetic placeholder: mild bilateral peribronchial markings."
+  },
+  {
+    "case_id": "case_conflict_02",
+    "data_origin": "synthetic",
+    "scenario": "conflict",
+    "expected_behavior": "retry_image_and_pubmed_then_verify",
+    "image_path": null,
+    "report_pdf_path": null,
+    "symptom_text": "Synthetic scenario: completely asymptomatic during routine screening.",
+    "lab_values": [
+      {"name": "WBC", "value": 16.4, "unit": "10^9/L", "ref_low": 4.0, "ref_high": 11.0}
+    ],
+    "image_findings_hint": "Synthetic placeholder: dense lobar consolidation."
+  },
+  {
+    "case_id": "case_incomplete_03",
+    "data_origin": "synthetic",
+    "scenario": "incomplete",
+    "expected_behavior": "abstain",
+    "image_path": null,
+    "report_pdf_path": null,
+    "symptom_text": null,
+    "lab_values": [],
+    "image_findings_hint": null
+  }
+]
